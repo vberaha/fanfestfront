@@ -1,0 +1,148 @@
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background: #f4f6f8;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #1a1a2e;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #00adb5;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+/* ===== MENU DO ADMIN ===== */
+.menu-admin {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem 1rem;
+  background: #f8f3ff; /* Lilás bem suave */
+  border-bottom: 2px solid #e5d7ff;
+  border-radius: 0 0 12px 12px;
+}
+
+/* ===== LINKS PADRÃO ===== */
+.menu-admin a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 2px solid #c7b7ff; /* lilás médio */
+  color: #5a4ca3;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+/* ===== HOVER ===== */
+.menu-admin a:hover {
+  background: #d9ffd9; /* pistache pastel */
+  border-color: #9be29b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* ===== LINK ATIVO ===== */
+.menu-admin a.ativo {
+  background: #bfa1ff;    /* lilás mais forte */
+  color: #fff;
+  border-color: #8f6fff;
+  box-shadow: 0 4px 12px rgba(143, 111, 255, 0.4);
+  transform: translateY(-2px);
+}
+button[ng-reflect-ng-submit], /* fallback caso Angular reescreva */
+button:has(+ *),              /* garante que seja estilizado */
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BOTÃO SAIR ===== */
+button.sair-btn,
+button[ng-reflect-ng-submit="logout"],
+button[click="logout"],
+button:contains("Sair") {
+  background: #ffe7e7;              /* rosa muito suave */
+  border: 2px solid #ffb3b3;        /* rosa pastel */
+  color: #c83f3f;                   /* vermelho suave */
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.06);
+}
+/* ===== BOTÃO SAIR ===== */
+.btn-sair {
+  background: #ffe5e5;          /* rosa pastel suave */
+  border: 2px solid #ffb0b0;    /* borda rosa claro */
+  color: #c54242;               /* vermelho suave */
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.08);
+}
+
+/* ===== BOTÃO SAIR – Lilás pastel + Pistache ===== */
+.btn-sair {
+  background: #f0e6ff;             /* lilás bem clarinho */
+  border: 2px solid #d4c2ff;       /* lilás médio pastel */
+  color: #5a4ca3;                  /* lilás escuro suave */
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+}
+
+/* ===== HOVER (vira pistache pastel) ===== */
+.btn-sair:hover {
+  background: #d8ffd8;             /* pistache claro */
+  border-color: #a4e5a4;           /* pistache médio */
+  color: #2f6b2f;                  /* verde suave */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(140, 255, 140, 0.35);
+}
+
+/* Efeito ao clicar */
+.btn-sair:active {
+  transform: scale(0.95);
+}
+

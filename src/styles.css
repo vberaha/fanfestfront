@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #222;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+body {
+  background-color: #f7f2ff !important; /* mesma cor lilás pastel */
+}
+body.claro {
+  background: #ffffff !important; /* fundo claro */
+  color: #000000 !important;
+}
+
+body.escuro {
+  background: #0d0d0f !important; /* fundo escuro acessível */
+  color: #f0f0f0 !important;
+}
+
+body {
+  transition: background .3s ease, color .3s ease;
+}
+/* ====================== */
+/*      TEMA CLARO        */
+/* ====================== */
+body.claro {
+  --bg: #ffffff;
+  --text: #000000;
+  --button-bg: #eeeeee;
+  --button-text: #000000;
+}
+
+/* ====================== */
+/*   TEMA CLARO PASTEL    */
+/* ====================== */
+body.pastel {
+  --bg: #f5ecff; /* lilás pastel */
+  --text: #2b2340;
+  --button-bg: #e4d4ff;
+  --button-text: #2b2340;
+}
+
+/* ====================== */
+/*   TEMA DARK GAMER      */
+/* ====================== */
+body.gamer {
+  --bg: #0b0014;
+  --text: #e2d9ff;
+  --button-bg: #9d4edd;
+  --button-text: #ffffff;
+}
+
+/* ====================== */
+/*     estilo global       */
+/* ====================== */
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+  transition: background 0.3s, color 0.3s;
+  margin: 0;
+}
+

@@ -1,0 +1,70 @@
+<!-- 🌟 Seção de Boas-Vindas -->
+<section class="intro">
+  <div class="intro-content">
+    <h1>Entre no mundo da imaginação!</h1>
+    <p>Fantasias incríveis para todas as idades e ocasiões.</p>
+    <p>Endereço: Avenida Paulista,113.</p>
+
+    <!-- 🔹 Botão principal para explorar produtos -->
+    <button class="btn-primary" routerLink="/produtos">
+      Explorar Catálogo
+    </button>
+
+    <!-- 🔹 Botões de Login/Cadastro (quando NÃO logado) -->
+    <div class="botoes-overlay" *ngIf="!usuarioLogado">
+      <button class="btn-login" routerLink="/login">Login</button>
+      <button class="btn-cadastro" routerLink="/cadastro">Cadastro</button>
+    </div>
+
+    <!-- 🔹 Info do usuário logado -->
+    <div class="usuario-logado" *ngIf="usuarioLogado">
+      <p>
+        👋 Olá,
+        <strong>{{
+          usuarioLogado.nome || usuarioLogado.email
+        }}</strong
+        >!
+      </p>
+      <button class="btn-sair" (click)="logout()">Sair</button>
+    </div>
+  </div>
+
+  <!-- 🔹 Imagem de destaque -->
+  <img src="assets/fantas.jpeg" alt="Fantasias criativas" class="intro-img" />
+</section>
+
+<!-- 🧩 Seção de Categorias -->
+<section class="categorias">
+  <h2>Categorias Populares</h2>
+  <div class="grid">
+    <div class="card" *ngFor="let categoria of categorias">
+      <img [src]="categoria.imagem" [alt]="categoria.nome" />
+      <h3>{{ categoria.nome }}</h3>
+    </div>
+  </div>
+</section>
+
+<!-- 🛍️ Seção de Produtos em Destaque -->
+<section class="destaques">
+  <h2>Mais Vendidos</h2>
+
+  <div class="produtos">
+    <div class="produto" *ngFor="let produto of produtosDestaque">
+      <img [src]="produto.imagem" [alt]="produto.nome" />
+      <h4>{{ produto.nome }}</h4>
+
+      <!-- 🔹 Preço formatado em R$ -->
+      <p>{{ produto.preco | currency: 'BRL':'symbol':'1.2-2' }}</p>
+
+      <!-- 🔹 Botões de ação -->
+      <div class="botoes-produto">
+        <button class="btn-comprar" (click)="comprarProduto(produto)">
+          Comprar
+        </button>
+        <button class="btn-adicionar" (click)="adicionarAoCarrinho(produto)">
+          Adicionar ao Carrinho
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

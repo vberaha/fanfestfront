@@ -1,0 +1,324 @@
+
+:host {
+  display: block;
+  background-color: #f7f2ff !important; /* lilás pastel claríssimo */
+}
+
+/* ===================== ESTRUTURA GERAL ===================== */
+section {
+  width: 100%;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+
+  /* AQUI EU APLIQUEI O FUNDO QUE VOCÊ QUER */
+
+  background-color: #f7f2ff !important; /* lilás pastel MUITO claro */
+}
+
+
+/* ===================== INTRO ===================== */
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #cde8b0, #dcd3f8); /* pistache + lilás claro */
+  color: #2f2f2f;
+  border-radius: 20px;
+  margin-bottom: 3rem;
+  padding: 3rem 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  position: relative;
+
+    /* REMOVE A LINHA BRANCA ENTRE O BANNER E AS CATEGORIAS */
+  margin-bottom: 0 !important;
+
+  padding: 3rem 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  position: relative;
+}
+
+
+.intro-content {
+  max-width: 500px;
+  padding: 1.5rem;
+}
+
+.intro-content h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #3b3a37;
+  margin-bottom: 1rem;
+}
+
+.intro-content p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.intro-img {
+  width: 350px;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* ===================== BOTÕES ===================== */
+.btn-primary,
+.btn-login,
+.btn-cadastro {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #b5d7a8; /* pistache suave */
+  color: #2f2f2f;
+}
+.btn-primary:hover {
+  background-color: #a3c598;
+  transform: scale(1.05);
+}
+
+.btn-login {
+  background-color: #c2b5f3; /* lilás pastel */
+  color: #2f2f2f;
+}
+.btn-login:hover {
+  background-color: #b2a3ee;
+  transform: scale(1.05);
+}
+
+.btn-cadastro {
+  background-color: #a8e6cf; /* verde-menta pastel */
+  color: #2f2f2f;
+}
+.btn-cadastro:hover {
+  background-color: #98d6bf;
+  transform: scale(1.05);
+}
+
+/* ===================== POSICIONAMENTO DOS BOTÕES SOBRE A IMAGEM ===================== */
+.botoes-overlay {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* ===================== ÁREA DO USUÁRIO LOGADO ===================== */
+.usuario-logado {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.usuario-logado p {
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 6px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.btn-sair {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-sair:hover {
+  background: #b02a37;
+}
+
+/* ===================== CATEGORIAS ===================== */
+.categorias h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===================== CARD ===================== */
+
+.card {  
+background-color: #fff3f8; /* rosa neve super claro */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+}
+
+.card h3 {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* ===================== PRODUTOS / DESTAQUES ===================== */
+.destaques {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.destaques h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.produtos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.produto {
+   background-color: #fff3f8; /* rosa neve super clarinho */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+  width: 180px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+}
+
+.produto img {
+  width: 130px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto 0.5rem;
+  display: block;
+}
+
+/* ===================== BOTÕES DE PRODUTO ===================== */
+.botoes-produto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn-comprar,
+.btn-adicionar {
+  flex: 1;
+  min-width: 120px;
+  padding: 8px 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-comprar {
+  background-color: #b5d7a8; /* pistache */
+  color: #2f2f2f;
+}
+.btn-comprar:hover {
+  background-color: #a3c598;
+}
+
+.btn-adicionar {
+  background-color: #c2b5f3; /* lilás */
+  color: #2f2f2f;
+}
+.btn-adicionar:hover {
+  background-color: #b2a3ee;
+}
+
+/* ===================== RESPONSIVIDADE ===================== */
+@media (max-width: 1024px) {
+  .intro-content h1 {
+    font-size: 2rem;
+  }
+  .intro-content p {
+    font-size: 1rem;
+  }
+  .intro-img {
+    width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  .intro-content {
+    padding: 0;
+  }
+  .intro-img {
+    width: 250px;
+    margin-top: 20px;
+  }
+  .grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+  .produto {
+    width: 160px;
+  }
+  .produto img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-content h1 {
+    font-size: 1.6rem;
+  }
+  .intro-content p {
+    font-size: 0.95rem;
+  }
+  .produto {
+    width: 140px;
+    padding: 0.8rem;
+  }
+  .produto img {
+    width: 90px;
+    height: 90px;
+  }
+}

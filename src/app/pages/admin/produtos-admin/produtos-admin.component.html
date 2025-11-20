@@ -1,0 +1,39 @@
+<h2>Gerenciar Produtos</h2>
+
+<!-- FORMULÁRIO -->
+<div class="form-container">
+
+  <input 
+    type="text" 
+    placeholder="Nome do produto" 
+    [(ngModel)]="novoProduto.nome">
+
+  <input 
+    type="number" 
+    placeholder="Preço" 
+    [(ngModel)]="novoProduto.preco">
+
+  <input 
+    type="text" 
+    placeholder="URL da imagem" 
+    [(ngModel)]="novoProduto.imagem">
+
+  <button class="btn-add" (click)="adicionar()">Adicionar</button>
+</div>
+
+<hr>
+
+<!-- LISTA -->
+<div class="lista">
+  <div class="item" *ngFor="let p of produtosService.getProdutos()">
+
+    <img [src]="p.imagem" class="thumb">
+
+    <div class="info">
+      <strong>{{ p.nome }}</strong> <br>
+      <span>{{ p.preco | currency:'BRL':'symbol':'1.2-2':'pt-BR' }}</span>
+    </div>
+
+    <button class="btn-remove" (click)="excluir(p.id)">Excluir</button>
+  </div>
+</div>

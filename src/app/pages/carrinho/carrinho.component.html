@@ -1,0 +1,42 @@
+<section class="carrinho-container">
+  <h2>Carrinho de Compras 🛍️</h2>
+
+  <table *ngIf="carrinho.length > 0; else vazio">
+    <thead>
+      <tr>
+        <th>Produto</th>
+        <th>Preço</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let item of carrinho; index as i">
+        <td>{{ item.nome }}</td>
+        <td>{{ item.preco | currency: 'BRL':'symbol':'1.2-2':'pt-BR' }}</td>
+        <td>
+          <button class="btn-remover" (click)="removerDoCarrinho(i)">
+            Remover
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="total" *ngIf="carrinho.length > 0">
+    <strong>Total:</strong>
+    {{ getTotal() | currency: 'BRL':'symbol':'1.2-2':'pt-BR' }}
+  </div>
+
+  <button
+    *ngIf="carrinho.length > 0"
+    class="btn-esvaziar"
+    (click)="esvaziarCarrinho()"
+  >
+    Esvaziar carrinho
+  </button>
+
+  <ng-template #vazio>
+    <p>Seu carrinho está vazio 😢</p>
+  </ng-template>
+</section>

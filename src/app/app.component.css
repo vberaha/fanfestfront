@@ -1,0 +1,15 @@
+body {
+  background: linear-gradient(to right, #ffccff, #ccffff);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #6a0dad;
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 2rem;
+  text-shadow: 2px 2px #fff;
+}
+

@@ -1,0 +1,116 @@
+/* ===================== CONTAINER GERAL ===================== */
+.page--cadastro {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4e9ff, #e8ffe8); /* lilás MUITO claro + pistache bem suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* CARD DO FORMULÁRIO */
+.page-inner {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  border: 2px solid #f0dfff; /* lilás neve */
+  animation: fadeIn 0.3s ease;
+}
+
+/* ===================== TÍTULO ===================== */
+.page-inner h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #4b2e83; /* lilás mais suave */
+  text-align: center;
+}
+
+/* ===================== LABELS ===================== */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #55614d; /* pistache escuro elegante */
+}
+
+/* ===================== INPUTS ===================== */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #d7f8c8; /* pistache claríssimo */
+  border-radius: 10px;
+  background: #fafff6; /* quase branco com tom pistache */
+  margin-bottom: 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+input:focus {
+  border-color: #c9a8ff; /* lilás suave */
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(201, 168, 255, 0.25);
+}
+
+/* ===================== BOTÃO ===================== */
+.btn-cadastrar {
+  width: 100%;
+  padding: 12px;
+  background: #0b72ff; /* azul igual do login */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-cadastrar:hover {
+  background: #095ed4; /* azul escuro igual hover do login */
+}
+
+
+
+
+/* ===================== LINK PARA LOGIN ===================== */
+.login-link {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 14px;
+  color: #030008; /* lilás */
+}
+
+.login-link a {
+  color: #6ccc9f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== ANIMAÇÃO ===================== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================== RESPONSIVO ===================== */
+@media (max-width: 480px) {
+  .page-inner {
+    padding: 24px;
+  }
+
+  .page-inner h2 {
+    font-size: 22px;
+  }
+}

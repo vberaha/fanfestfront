@@ -1,0 +1,31 @@
+<section class="produtos-container">
+  <h2>Catálogo de Produtos</h2>
+
+  <div class="grid-produtos">
+    <div class="produto-card" *ngFor="let produto of produtos">
+
+      <!-- ✔ classe corrigida -->
+      <img class="produto-imagem" [src]="produto.imagem" [alt]="produto.nome" />
+
+      <h3>{{ produto.nome }}</h3>
+
+      <!-- ✔ pipe corrigido -->
+      <p>{{ produto.preco | currency:'BRL':'symbol':'1.2-2':'pt-br' }}</p>
+
+      <button class="btn-comprar" (click)="adicionarAoCarrinho(produto)">
+        Adicionar ao carrinho
+      </button>
+
+      <button class="btn-comprar" (click)="comprarProduto(produto)">
+        Comprar
+      </button>
+
+    </div>
+  </div>
+
+  <div style="margin-top: 2rem;">
+    <button class="btn-primary" (click)="irParaCarrinho()">
+      Ir para o Carrinho 🛒
+    </button>
+  </div>
+</section>

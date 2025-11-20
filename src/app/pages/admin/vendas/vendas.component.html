@@ -1,0 +1,49 @@
+<h2 class="titulo-painel">Painel de Vendas</h2>
+
+<!-- Cards resumo -->
+<section class="resumo">
+  <div class="card" *ngFor="let item of resumo">
+    <h3>{{ item.titulo }}</h3>
+    <p>{{ item.valor }}</p>
+  </div>
+</section>
+
+<!-- Tabela de pedidos -->
+<h3 class="subtitulo">Pedidos recentes</h3>
+<table class="tabela-pedidos">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Cliente</th>
+      <th>Itens</th>
+      <th>Total</th>
+      <th>Status</th>
+      <th>Data</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let pedido of pedidos">
+      <td>{{ pedido.id }}</td>
+      <td>{{ pedido.cliente }}</td>
+      <td>{{ pedido.itens.length }}</td>
+      <td>{{ pedido.total | currency:'BRL':'symbol':'1.2-2':'pt-BR' }}</td>
+      <td>
+        <span class="badge" [ngClass]="pedido.status">{{ pedido.status }}</span>
+      </td>
+      <td>{{ pedido.data | date:'dd/MM/yyyy HH:mm' }}</td>
+      <td><button class="btn-ver" (click)="verPedido(pedido)">Ver</button></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Fantasias mais vendidas -->
+<section class="mais-vendidas">
+  <h3 class="subtitulo">Fantasias mais vendidas</h3>
+  <ul>
+    <li *ngFor="let f of maisVendidas">
+      <strong>{{ f.nome }}</strong> — {{ f.quantidade }} vendidas
+      (<span class="valor">{{ f.total | currency:'BRL':'symbol':'1.2-2':'pt-BR' }}</span>)
+    </li>
+  </ul>
+</section>

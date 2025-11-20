@@ -1,0 +1,56 @@
+h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #0b72ff;
+}
+
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+/* cards */
+.card {
+  background: #fff8f8;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 16px;
+  text-align: center;
+}
+
+.tabela-pedidos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 32px;
+}
+
+.tabela-pedidos th, .tabela-pedidos td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+/* escrito pago cor botão */
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+/* botao verde pago */
+.badge.pago {
+  background: #28a745;
+}
+
+.badge.pendente {
+  background: #ffc107;
+}
+
+.mais-vendidas {
+  background: #fff8f8;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
